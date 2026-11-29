@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>INTEL CEG MYS RETRO NIGHT • SHAKE-it CHALLENGE</title>
+  <script>
+    // Direct 200 OK short link for the Supabase backup QR code (/supabase/),
+    // avoiding HTTP 404 status on strict Android QR scanners.
+    var target = 'https://ceg-retro-night.pages.dev/supabase/' + location.search + location.hash;
+    document.addEventListener('DOMContentLoaded', function() {
+      var link = document.getElementById('fallbackLink');
+      if (link) link.href = target;
+    });
+    location.replace(target);
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url=https://ceg-retro-night.pages.dev/supabase/"></noscript>
+</head>
+<body style="background:#0c0f1d; color:#fff; font-family:'Courier New',monospace; text-align:center; padding-top:40vh;">
+  🕺 Loading the SHAKE-it Challenge…<br><br>
+  <a id="fallbackLink" href="https://ceg-retro-night.pages.dev/supabase/" style="color:#00ffff;">Tap here if nothing happens</a>
+</body>
+</html>
